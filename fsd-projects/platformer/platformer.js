@@ -37,8 +37,8 @@ $(function () {
     createPlatform(550,650, 100 , 15, color[Math.floor(Math.random()*color.length)]);
     createPlatform(550,515, 100 , 15, color[Math.floor(Math.random()*color.length)]);
     createPlatform(600,200, 100 , 540, color[Math.floor(Math.random()*color.length)]);
-    createPlatform(300,400, 100 , 20, color[Math.floor(Math.random()*color.length)]);
-    createPlatform(300,265, 100 , 20, color[Math.floor(Math.random()*color.length)]);
+    createPlatform(300,400, 120 , 20, color[Math.floor(Math.random()*color.length)]);
+    createPlatform(300,265, 110 , 20, color[Math.floor(Math.random()*color.length)]);
     createPlatform(300,100, 90, 320, color[Math.floor(Math.random()*color.length)]);
     createPlatform(800,200, 90, 20, color[Math.floor(Math.random()*color.length)], 800, 1300, 1);
 
@@ -48,14 +48,16 @@ $(function () {
     createPlatform(190, 100, 10, 75, "lightblue");
 
     // TODO 3 - Create Collectables
-    createCollectable("database",625, 150, 0.1 , 1);
-    createCollectable("diamond",130, 110, 0.1 , 1.01);
+    createCollectable("diamond",130, 110, 0.1 ,1.02,100,170,10);
     createCollectable("database", 150, 300, 0.1, 1);
-
+    createCollectable("database",625, 150, 0.1 , 1);
+    createCollectable("database",1200, 600, 0.1 , 1,800,1125,1);
 
     
     // TODO 4 - Create Cannons
-    createCannon("right", 300, 2000);
+    createCannon("right", 300, 3000);
+    createCannon("left", 100, 3000);
+    createCannon("bottom", 800, 1500);
 
     
     
